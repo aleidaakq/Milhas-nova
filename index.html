@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milhas PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>✈️ Milhas PRO</h1>
+
+  <div class="box">
+    <h3>Adicionar Programa</h3>
+    <input id="nome" placeholder="Programa">
+    <input id="milhas" type="number" placeholder="Milhas">
+    <input id="valor" type="number" placeholder="€ por 1000 milhas">
+    <button onclick="add()">Adicionar</button>
+  </div>
+
+  <div class="box">
+    <h3>Criar Promoção</h3>
+    <input id="nomePromo" placeholder="Nome da promoção">
+    <input id="valorPromo" type="number" placeholder="Bônus %">
+    <button onclick="addPromo()">Salvar Promoção</button>
+  </div>
+
+  <div class="box">
+    <h3>Radar de Promoções</h3>
+    <select id="promoSelect"></select>
+    <button onclick="aplicarPromo()">Aplicar</button>
+  </div>
+
+  <div class="box">
+    <h3>Configuração</h3>
+    <input id="minBonus" type="number" placeholder="Bônus mínimo ideal (%)">
+  </div>
+
+  <div class="box">
+    <h3>Conversão</h3>
+    <select id="origem"></select>
+    <select id="destino"></select>
+    <input id="taxa" type="number" placeholder="Taxa">
+    <input id="bonus" type="number" placeholder="Bônus %">
+    <button onclick="converter()">Simular</button>
+    <pre id="resultado"></pre>
+  </div>
+
+  <div class="box">
+    <h3>Ranking</h3>
+    <ul id="ranking"></ul>
+  </div>
+
+  <div class="box">
+    <canvas id="grafico"></canvas>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
